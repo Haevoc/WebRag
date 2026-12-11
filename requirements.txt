@@ -1,0 +1,12 @@
+langchain_community 
+beautifulsoup4
+html2text
+python-dotenv
+google-generativeai
+langchain-google-genai
+langchain
+langchain-text-splitters
+langchainhub
+faiss-cpu
+tiktoken
+gradio

@@ -1,0 +1,28 @@
+Here are tailored sample questions organized by topic that will test how effectively your RAG system retrieves information from these specific pages:
+
+1. Fundamentals & Resource Setup
+What are the pre-requisite steps for setting up Microsoft Azure Cognitive Services in a lab environment?
+
+How do you register or update Azure resource providers for AI services?
+
+What core skills are measured in the AI-102 certification exam?
+
+2. Security & Monitoring
+How do you secure Azure AI / Cognitive Services using keys, endpoints, and access control?
+
+What metrics and tools are recommended for monitoring Azure Cognitive Services usage and health?
+
+3. Text & Language Processing
+What are the key steps to extract entities, key phrases, or sentiment using Azure Text Analytics?
+
+How does translation work in Azure Cognitive Services, and how do you implement text translation in code?
+
+4. Speech Services
+How do you configure speech-to-text and text-to-speech in Azure AI?
+
+What resources or classes are required to run a basic speech synthesis lab module?
+
+5. Deployment & Containers
+How do you deploy and run Azure Cognitive Services inside Docker containers?
+
+What container environment variables or endpoint parameters need to be configured for local container usage?
